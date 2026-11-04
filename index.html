@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#020204">
+    <link rel="manifest" href="manifest.json">
+    <title>PRISM ECHO: Glass & Light</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Three.js (Local bundle with CDN fallback) -->
+    <script src="assets/three.min.js"></script>
+    <script>
+        if (typeof THREE === 'undefined') {
+            document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>');
+        }
+    </script>
+</head>
+<body>
+    <!-- 3D Optical Canvas -->
+    <canvas id="render-canvas"></canvas>
+
+    <!-- Visual Overlays -->
+    <div id="vignette-overlay"></div>
+    <div id="shatter-flash"></div>
+
+    <!-- Minimalist HUD -->
+    <div id="hud">
+        <div class="brand-section">
+            <div class="game-title">PRISM ECHO</div>
+            <div class="game-subtitle">GLASS & LIGHT</div>
+        </div>
+
+        <div class="center-harmonic">
+            <div class="harmonic-chord">✨ PERFECT FIFTH</div>
+            <div class="score-counter">0</div>
+        </div>
+
+        <div class="resonance-container">
+            <div class="resonance-label">RESONANCE</div>
+            <div class="resonance-bar-outer">
+                <div class="resonance-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Tutorial Prompt -->
+    <div id="hint-overlay">
+        <div class="hint-text">👆 TOUCH & ROTATE PRISM</div>
+    </div>
+
+    <!-- Stage Cleared Modal -->
+    <div id="modal-screen">
+        <div id="modal-title">HARMONY ACHIEVED</div>
+        <div class="modal-desc">The crystalline geometry resonates in pure harmonic alignment. Next optical constellation awaits.</div>
+        <button class="next-phase-btn">TRANSCEND</button>
+    </div>
+
+    <!-- Scripts in dependency order -->
+    <script src="src/audio.js"></script>
+    <script src="src/optics.js"></script>
+    <script src="src/crystals.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>

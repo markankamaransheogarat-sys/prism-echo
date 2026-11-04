@@ -1,0 +1,10 @@
+{
+  "name": "PRISM ECHO: Glass & Light",
+  "short_name": "PRISM ECHO",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020204",
+  "theme_color": "#020204",
+  "description": "Synesthetic optical laser refraction & singing crystal bowl puzzle in Three.js and Web Audio API"
+}
